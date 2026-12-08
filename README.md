@@ -100,3 +100,18 @@ accessPc/
 
 ## Screenshots
 <!-- Add screenshots: dashboard, video player, image gallery, folder navigation -->
+
+<!-- ACTIVITY:START -->
+_Updated automatically. Nothing outside these markers is touched._
+
+| Field | Value |
+| --- | --- |
+| Last checked | 2026-12-08T14:02:56+02:00 |
+| Primary language | JavaScript (plus CSS, Dockerfile, HTML) |
+| Open issues | 0 |
+| Last human commit | 2026-07-21 |
+
+Recent checks:
+
+- 2026-12-08T14:02:56+02:00
+<!-- ACTIVITY:END -->
